@@ -16,7 +16,6 @@ This project is structured to show:
 - Agile project management (sprints, backlog, deliverables)
 
 - Portfolio-ready documentation
---
 
 ## Background
 
