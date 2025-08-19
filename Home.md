@@ -48,63 +48,64 @@ This project is structured to show:
 
 - Agile Approach
 
+### Approach
+
 We will use Scrum with 1–2 week sprints. Work is tracked in backlog.md
-.
 
-Steps
+## Steps
 
-Define user stories in backlog
+1.Define user stories in backlog
 
-Develop features in short sprints
+2.Develop features in short sprints
 
-Test + integrate modules (vision_ai.py)
+3.Test + integrate modules (vision_ai.py)
 
-Review + adapt in next sprint
+4.Review + adapt in next sprint
 
-Solution Concepts
+## Solution Concepts
 
-Pre-trained YOLO for object detection
+- Pre-trained YOLO for object detection
 
-OpenCV for webcam + color detection
+- OpenCV for webcam + color detection
 
-Small dataset for facial recognition
+- Small dataset for facial recognition
 
-Performance Analysis
+## Performance Analysis
 
-FPS (frame rate) for real-time use
+- FPS (frame rate) for real-time use
 
-Accuracy benchmarks (logo/brand recognition)
+- Accuracy benchmarks (logo/brand recognition)
 
-Unit tests for helper functions
+- Unit tests for helper functions
 
-Project Management
+### Project Management
 
 Duration: Open-ended, managed in sprints
 
-Milestones:
+## Milestones:
 
-Sprint 1 → Webcam + YOLO pipeline
+1.Sprint 1 → Webcam + YOLO pipeline
 
-Sprint 2 → Color + brand recognition
+2.Sprint 2 → Color + brand recognition
 
-Sprint 3 → Facial recognition prototype
+3.Sprint 3 → Facial recognition prototype
 
-Sprint 4 → Refined pipeline + documentation
+4.Sprint 4 → Refined pipeline + documentation
 
-Task Tracking:
+## Task Tracking:
 
-Backlog items in docs/backlog.md
+1.Backlog items in docs/backlog.md
 
-GitHub Issues for sprint tasks
+2.GitHub Issues for sprint tasks
 
-Updates posted at sprint end
+3.Updates posted at sprint end
 
-Deliverables
+### Deliverables
 
-Iteration 1: Object detection (YOLO + webcam)
+1.Iteration 1: Object detection (YOLO + webcam)
 
-Iteration 2: Color + brand recognition
+2.Iteration 2: Color + brand recognition
 
-Iteration 3: Facial recognition
+3.Iteration 3: Facial recognition
 
-Iteration 4: Final integrated pipeline + polished docs
+4.Iteration 4: Final integrated pipeline + polished docs
