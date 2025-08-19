@@ -16,37 +16,38 @@ This project is structured to show:
 - Agile project management (sprints, backlog, deliverables)
 
 - Portfolio-ready documentation
+-
 
-Background
+## Background
 
-Motivation: Combine software engineering + AI while practicing Agile.
+- Motivation: Combine software engineering + AI while practicing Agile.
 
-Design: Modular system (object detection, color recognition, facial recognition).
+- Design: Modular system (object detection, color recognition, facial recognition).
 
-Tools: Python, OpenCV, YOLO, scikit-learn, TensorFlow/PyTorch.
+- Tools: Python, OpenCV, YOLO, scikit-learn, TensorFlow/PyTorch.
 
-Inspiration: Vision APIs (Google/Amazon) but built from scratch for learning.
+- Inspiration: Vision APIs (Google/Amazon) but built from scratch for learning.
 
-Objectives
-In Scope
+## Objectives
+### In Scope
 
-Real-time object detection (YOLO + webcam)
+- Real-time object detection (YOLO + webcam)
 
-Brand/logo recognition
+- Brand/logo recognition
 
-Color detection
+- Color detection
 
-Facial recognition (basic known faces)
+- Facial recognition (basic known faces)
 
-Out of Scope (for now)
+### Out of Scope (for now)
 
-Cloud deployment
+- Cloud deployment
 
-Production scalability
+- Production scalability
 
-Multi-user support
+- Multi-user support
 
-Agile Approach
+- Agile Approach
 
 We will use Scrum with 1–2 week sprints. Work is tracked in backlog.md
 .
