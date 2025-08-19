@@ -3,7 +3,7 @@
 Started on 08/17/2025
 
 ## Summary
--
+---
 Vision AI is a personal project exploring computer vision using an Agile approach.
 The system will recognize objects, brands, and colors in real-time, with future support for facial recognition.
 
