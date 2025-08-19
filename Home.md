@@ -54,13 +54,13 @@ We will use Scrum with 1–2 week sprints. Work is tracked in backlog.md
 
 ## Steps
 
-1.Define user stories in backlog
+1. Define user stories in backlog
 
-2.Develop features in short sprints
+2. Develop features in short sprints
 
-3.Test + integrate modules (vision_ai.py)
+3. Test + integrate modules (vision_ai.py)
 
-4.Review + adapt in next sprint
+4. Review + adapt in next sprint
 
 ## Solution Concepts
 
@@ -84,27 +84,27 @@ Duration: Open-ended, managed in sprints
 
 ## Milestones:
 
-1.Sprint 1 → Webcam + YOLO pipeline
+1. Sprint 1 → Webcam + YOLO pipeline
 
-2.Sprint 2 → Color + brand recognition
+2. Sprint 2 → Color + brand recognition
 
-3.Sprint 3 → Facial recognition prototype
+3. Sprint 3 → Facial recognition prototype
 
-4.Sprint 4 → Refined pipeline + documentation
+4. Sprint 4 → Refined pipeline + documentation
 
 ## Task Tracking:
 
-1.Backlog items in docs/backlog.md
+1. Backlog items in docs/backlog.md
 
-2.GitHub Issues for sprint tasks
+2. GitHub Issues for sprint tasks
 
-3.Updates posted at sprint end
+3. Updates posted at sprint end
 
-### Deliverables
+## Deliverables
 
-1.Iteration 1: Object detection (YOLO + webcam)
+1. Iteration 1: Object detection (YOLO + webcam)
 
-2.Iteration 2: Color + brand recognition
+2. Iteration 2: Color + brand recognition
 
 3.Iteration 3: Facial recognition
 
