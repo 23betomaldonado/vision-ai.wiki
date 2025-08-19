@@ -6,9 +6,9 @@ Establish real-time object detection using webcam input and YOLOv8, delivering a
 ## User Stories
 | ID | Description | Status |
 |----|-------------|--------|
-| US-1 | Webcam-based real-time detection | ✅ Done |
-| US-2 | Display bounding boxes with labels | ✅ Done |
-| US-3 | Modular architecture for future expansion | ⏳ In Progress |
+| US-1 | Webcam-based real-time detection | In Progress |
+| US-2 | Display bounding boxes with labels | In Progress |
+| US-3 | Modular architecture for future expansion |  In Progress |
 
 ## Tasks Completed
 1. **Environment Setup**
