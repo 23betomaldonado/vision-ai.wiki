@@ -11,11 +11,11 @@ Example Goal: If a Coca-Cola bottle is placed in front of the camera, the system
 
 This project is structured to show:
 
-AI/ML pipeline development
+- AI/ML pipeline development
 
-Agile project management (sprints, backlog, deliverables)
+- Agile project management (sprints, backlog, deliverables)
 
-Portfolio-ready documentation
+- Portfolio-ready documentation
 
 Background
 
